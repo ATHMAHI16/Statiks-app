@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="default"] {
+  --bg-canvas: #111214;
+  --bg-surface: #1E2024;
+  --bg-surface-2: #252830;
+  --border-dark: #2E323B;
+  --accent-lime: #9BEC00;
+  --accent-lime-shadow: #6BA300;
+  --accent-pie-gold: #FFE100;
+  --accent-streak-red: #FF4D6D;
+  --accent-core-cyan: #38BDF8;
+}
+
+[data-theme="cyber"] {
+  --accent-lime: #00F5D4;
+  --accent-lime-shadow: #00A892;
+}
+
+[data-theme="solar"] {
+  --accent-lime: #FF9F1C;
+  --accent-lime-shadow: #B86B00;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-2: var(--bg-surface-2);
+  --color-border-dark: var(--border-dark);
+  --color-lime: var(--accent-lime);
+  --color-lime-shadow: var(--accent-lime-shadow);
+  --color-pie-gold: var(--accent-pie-gold);
+  --color-streak-red: var(--accent-streak-red);
+  --color-core-cyan: var(--accent-core-cyan);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bebas), Impact, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: #F4F4F5;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111214;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E323B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3F4450;
+}
+
+.font-display {
+  font-family: var(--font-bebas), Impact, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.font-mono {
+  font-family: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes xp-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.animate-xp-shimmer {
+  animation: xp-shimmer 2.4s infinite linear;
+}
